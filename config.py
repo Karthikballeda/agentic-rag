@@ -1,0 +1,17 @@
+
+
+MODEL_NAME = "qwen2.5:1.5b"
+
+OLLAMA_URL = "http://localhost:11434"
+
+TEMPERATURE = 0.0
+
+CONTEXT_WINDOW = 2048
+
+MAX_OUTPUT_TOKENS = 256
+
+NUM_GPU = 0
+
+KEEP_ALIVE = "5m"
+
+MAX_ATTEMPTS = 2
